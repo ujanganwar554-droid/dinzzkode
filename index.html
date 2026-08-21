@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FF GIVE SKIN — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand">🔥 FF GIVE SKIN</div>
+      <p>Official Free Fire Skin Giveaway — Demo</p>
+    </header>
+
+    <section class="card">
+      <h1>Free Give Skin</h1>
+      <p class="muted">Pilih sampai 4 skin, isi ID Free Fire, lalu kirim.</p>
+
+      <h2>Pilih skin di bawah</h2>
+      <div id="selectionStatus" class="status">Belum dipilih (max 4)</div>
+      <div id="skinGrid" class="skin-grid"></div>
+
+      <form id="requestForm">
+        <h2>Isi ID Free Fire kalian dan nickname</h2>
+
+        <label for="name">Nama / nickname</label>
+        <input id="name" name="name" type="text" maxlength="30" placeholder="Nama / nickname" required>
+
+        <label for="ffid">ID Free Fire (Wajib)</label>
+        <input id="ffid" name="ffid" inputmode="numeric" maxlength="20" placeholder="ID Free Fire" required>
+
+        <label for="message">Pesan (Opsional)</label>
+        <textarea id="message" name="message" maxlength="200" placeholder="Pesan"></textarea>
+
+        <div id="formStatus" class="form-status">Skin belum dipilih. Pilih 1–4 skin di atas.</div>
+        <button type="submit">Kirim permintaan</button>
+      </form>
+    </section>
+
+    <section class="card redeem">
+      <h2>Redeem Code</h2>
+      <p class="muted">Demo lokal: bagian ini tidak terhubung ke server atau akun Free Fire.</p>
+
+      <form id="redeemIdForm">
+        <label for="redeemId">ID Free Fire (Wajib)</label>
+        <input id="redeemId" inputmode="numeric" maxlength="20" placeholder="Masukkan ID Free Fire" required>
+        <button type="submit">Lanjut ke Redeem</button>
+      </form>
+
+      <div id="redeemPanel" class="hidden">
+        <p>Halo! ID: <strong id="displayId">—</strong></p>
+        <label for="code">Kode Redeem</label>
+        <input id="code" maxlength="32" placeholder="Masukkan kode redeem">
+        <button id="redeemBtn" type="button">Redeem Sekarang</button>
+        <button id="changeIdBtn" type="button" class="secondary">Ganti ID</button>
+        <p id="redeemResult" class="form-status"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
